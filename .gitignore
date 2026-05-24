@@ -1,0 +1,23 @@
+# Local reference assets extracted from the inspiration reel
+.reel_frames/
+
+# macOS
+.DS_Store
+
+# Node / Electron
+node_modules/
+dist/
+out/
+build/
+*.log
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Swift / Xcode (if we end up native)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+.build/
