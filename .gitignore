@@ -21,3 +21,9 @@ build/
 *.xcworkspace/xcuserdata/
 DerivedData/
 .build/
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
